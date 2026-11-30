@@ -1,0 +1,27 @@
+# Original source photo; the website uses assets/profile.jpg.
+/fotomij/
+
+# Credentials and local agent/editor settings.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.git-credentials
+.netrc
+/.aws/
+/.codex/
+/.agents/
+/.vscode/
+/.idea/
+
+# Local dependencies, caches, logs, and operating-system files.
+node_modules/
+__pycache__/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
